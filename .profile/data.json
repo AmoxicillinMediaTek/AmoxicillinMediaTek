@@ -1,8 +1,8 @@
 {
- "key": "b235268f",
+ "key": "a03a0a5c",
  "stars": 5,
- "contributions": 864,
- "repos": 104,
+ "contributions": 866,
+ "repos": 105,
  "followers": 1,
  "languages": [
   [
@@ -15,23 +15,23 @@
   ],
   [
    "Lua",
-   13077182
+   11056502
   ],
   [
    "Java",
-   10980105
+   10987730
   ],
   [
    "TypeScript",
    9424602
   ],
   [
-   "HTML",
-   2921524
+   "JavaScript",
+   4780531
   ],
   [
-   "Python",
-   2575230
+   "HTML",
+   2932672
   ]
  ],
  "days": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 4,
     "day": 28,
     "today": true
    }
@@ -197,6 +197,15 @@
    "fork": false,
    "stars": 1,
    "language": "Luau",
+   "topics": []
+  },
+  {
+   "name": "Nucleus",
+   "url": "https://github.com/AmoxicillinMediaTek/Nucleus",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
@@ -1052,15 +1061,6 @@
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "Web",
-   "url": "https://github.com/AmoxicillinMediaTek/Web",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Lua",
    "topics": []
   }
  ]
