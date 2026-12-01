@@ -1,5 +1,5 @@
 {
- "key": "1a12e9be",
+ "key": "cae18778",
  "stars": 5,
  "contributions": 841,
  "repos": 105,
@@ -19,11 +19,11 @@
   ],
   [
    "Java",
-   11017472
+   11027920
   ],
   [
    "TypeScript",
-   9424602
+   9434088
   ],
   [
    "HTML",
@@ -47,7 +47,7 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 4,
     "day": 17,
     "today": false
    },
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 13,
     "day": 1,
     "today": true
    },
@@ -184,13 +184,32 @@
    "topics": []
   },
   {
+   "name": "ScAgent",
+   "url": "https://github.com/AmoxicillinMediaTek/ScAgent",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "Swifty",
    "url": "https://github.com/AmoxicillinMediaTek/Swifty",
-   "text": "Created with kodari.ai",
+   "text": "Client-side Fabric mod that makes Minecraft 1.21.11 render faster: chunk loading, translucent sorting, block entity culling, particles and quicker resource pack reloads.",
    "fork": false,
    "stars": 0,
    "language": "Java",
-   "topics": []
+   "topics": [
+    "fabric",
+    "fabric-mod",
+    "java-21",
+    "minecraft",
+    "minecraft-mod",
+    "optimization",
+    "performance",
+    "rendering",
+    "sodium"
+   ]
   },
   {
    "name": "LoopyCode",
@@ -217,15 +236,6 @@
    "fork": false,
    "stars": 0,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "AcAgent",
-   "url": "https://github.com/AmoxicillinMediaTek/AcAgent",
-   "text": "AcAgent an ai coding agent",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
    "topics": []
   },
   {
