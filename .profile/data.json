@@ -1,7 +1,7 @@
 {
- "key": "26cd70d8",
+ "key": "fe70394b",
  "stars": 5,
- "contributions": 880,
+ "contributions": 885,
  "repos": 106,
  "followers": 1,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Lua",
-   12924569
+   12358327
   ],
   [
    "Java",
@@ -27,7 +27,7 @@
   ],
   [
    "HTML",
-   2915954
+   2918089
   ],
   [
    "Python",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 15,
+    "c": 20,
     "day": 5,
     "today": true
    }
@@ -159,6 +159,15 @@
    "fork": false,
    "stars": 0,
    "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Studfuscator",
+   "url": "https://github.com/AmoxicillinMediaTek/Studfuscator",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Lua",
    "topics": []
   }
  ],
