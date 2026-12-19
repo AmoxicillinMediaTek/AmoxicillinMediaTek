@@ -1,13 +1,13 @@
 {
- "key": "3286c22d",
+ "key": "ef3c4870",
  "stars": 5,
  "contributions": 871,
- "repos": 108,
+ "repos": 109,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   23011995
+   24595110
   ],
   [
    "WebAssembly",
@@ -19,7 +19,7 @@
   ],
   [
    "Lua",
-   11903165
+   11800898
   ],
   [
    "TypeScript",
@@ -225,6 +225,26 @@
    "stars": 0,
    "language": "Kotlin",
    "topics": []
+  },
+  {
+   "name": "Knox",
+   "url": "https://github.com/AmoxicillinMediaTek/Knox",
+   "text": "Android AI chat client with on-device models (llama.cpp), agent tools in a sandboxed Alpine Linux, and a built-in code editor with Git. Kotlin, Jetpack Compose.",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "ai",
+    "alpine-linux",
+    "android",
+    "code-editor",
+    "jetpack-compose",
+    "kotlin",
+    "llama-cpp",
+    "llm",
+    "local-llm",
+    "openai-compatible"
+   ]
   },
   {
    "name": "Studfuscator",
@@ -1071,15 +1091,6 @@
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "96soul",
-   "url": "https://github.com/AmoxicillinMediaTek/96soul",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Lua",
    "topics": []
   }
  ]
