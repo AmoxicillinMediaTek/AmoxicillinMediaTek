@@ -1,8 +1,8 @@
 {
- "key": "e13f7c1b",
+ "key": "134343b4",
  "stars": 5,
- "contributions": 894,
- "repos": 110,
+ "contributions": 902,
+ "repos": 111,
  "followers": 1,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Java",
-   13441441
+   13507275
   ],
   [
    "Lua",
@@ -31,7 +31,7 @@
   ],
   [
    "HTML",
-   2905072
+   2904152
   ]
  ],
  "days": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 12,
     "day": 26,
     "today": true
    }
@@ -206,6 +206,15 @@
    "fork": false,
    "stars": 1,
    "language": "Luau",
+   "topics": []
+  },
+  {
+   "name": "ncs-visualizer",
+   "url": "https://github.com/AmoxicillinMediaTek/ncs-visualizer",
+   "text": "NoCopyrightSounds-style 3D audio visualizer ring for Minecraft 1.21.11 (Fabric)",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
    "topics": []
   },
   {
@@ -1082,15 +1091,6 @@
    "fork": false,
    "stars": 0,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "wintaw",
-   "url": "https://github.com/AmoxicillinMediaTek/wintaw",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   }
  ]
